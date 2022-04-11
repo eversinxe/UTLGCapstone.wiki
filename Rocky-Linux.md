@@ -5,3 +5,7 @@ In this project, the configurations of Rocky 8 Os's will be used. With the use o
     - [[dc1]]
     - [[app1]]
     - [[client1]]
+
+- ### OpenVAS Configuration
+    - [[OpenVAS configuration]]
+    - [[issues]]
