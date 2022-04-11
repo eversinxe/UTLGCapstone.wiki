@@ -1,4 +1,4 @@
-- [[Setup and Configurations]]
+- Setup and Configurations
     - [[fw1]]
     - [[dc1]]
     - [[app1]]
