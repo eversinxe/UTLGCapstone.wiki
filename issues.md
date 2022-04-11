@@ -1,3 +1,5 @@
+## Issues
+
 One main issue I ran and I am still having is DNS related issues, the only server that seemed to be able to connect is the fw1 machine. Another issue, I ran into was when I was trying to build heimdal. I ran the following command:
 
     # ./configure  --enable-opt=no --disable-otp --prefix=/opt/heimdal
