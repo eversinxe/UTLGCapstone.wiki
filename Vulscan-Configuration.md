@@ -1,3 +1,3 @@
 In this configuration, the Vulscan software was implemented and downloaded on the ubuntu virtual machine. Vulscan is an open-source scanner and allows for security and logging when clients/users download software. 
 
-    - [[
+    - [[Vulscan setup]]
