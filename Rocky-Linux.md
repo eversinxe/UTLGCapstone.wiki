@@ -9,3 +9,7 @@ In this project, the configurations of Rocky 8 Os's will be used. With the use o
 - ### OpenVAS Configuration
     - [[OpenVAS configuration]]
     - [[issues]]
+
+- ### Vulscan Configuration
+    - [[Vulscan Configuration]]
+    - [[issues]]
