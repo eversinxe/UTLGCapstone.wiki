@@ -12,4 +12,4 @@ In this project, the configurations of Rocky 8 Os's will be used. With the use o
 
 - ### Vulscan Configuration
     - [[Vulscan Configuration]]
-    - [[issues]]
+    - [[Vulscan issues]]
